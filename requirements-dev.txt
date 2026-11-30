@@ -7,7 +7,7 @@ black==26.10.1
 mypy==2.4.1
 mypy-extensions==1.2.0
 pylint==4.1.4
-ruff==0.17.5
+ruff==0.17.6
 
 # Test runner (`make test coverage`).
 pytest==9.2.0
@@ -16,7 +16,7 @@ pytest-mock==3.17.0
 
 # The tests parse YAML: `action.yml` (`tests/test_action_yml.py`, `tests/docs/pages.py`), `test.yml`
 # (`tests/docs/test_ci_filter.py`) and the pages' `yaml` examples (`tests/docs/test_examples.py`).
-PyYAML==6.0.3
+PyYAML==6.0.4
 
 # The rendering tests parse the written Markdown as CommonMark.
 markdown-it-py==4.3.0
