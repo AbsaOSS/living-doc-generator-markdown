@@ -1,6 +1,7 @@
 # Written by agd. Commit it, and don't edit it by hand.
 agd-lock 1
 source agentic-defaults https://github.com/Zejnilovic/agentic-defaults.git 0.6.0
+commit agentic-defaults e23166db463e19a4c2fa88d37d69354a24a6f981
 pack agentic-defaults core
 file agentic-defaults .claude/agents/analyst.md 22d4c1c6db20b3957e50c9e232902fb7c1e02da1
 file agentic-defaults .claude/agents/architect.md add7257a5360c0b20feb4d76f5759a153571e5d9
